@@ -1,0 +1,25 @@
+# Qt/qmake generated files
+Makefile
+Makefile.*
+.qmake.stash
+*.pro.user
+.qtcreator/
+
+# Build output
+debug/
+release/
+tests/debug/
+tests/release/
+
+# Runtime data
+*.db
+*.db-journal
+logs/
+config/
+
+# IDE and OS files
+.vs/
+.vscode/
+*.user
+*.user.*
+Thumbs.db
